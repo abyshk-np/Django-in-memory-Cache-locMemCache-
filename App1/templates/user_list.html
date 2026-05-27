@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>YouTube Users</title>
+</head>
+
+<body>
+    <h1>YouTube User List</h1>
+
+    <table border="1">
+        <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Subscribers</th>
+        </tr>
+
+        {% for user in users %}
+        <tr>
+            <td>{{ user.name }}</td>
+            <td>{{ user.email }}</td>
+            <td>{{ user.subscribers }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+
+</body>
+</html>
